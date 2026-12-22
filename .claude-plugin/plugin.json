@@ -1,0 +1,8 @@
+{
+  "name": "rules-that-hold",
+  "version": "1.0.0",
+  "description": "Turns the rules in your CLAUDE.md into checks that block git commit, push and publish. Every rule carries a known-bad example that proves it works.",
+  "author": {"name": "Edge", "url": "https://github.com/EdgeF-4"},
+  "license": "MIT",
+  "keywords": ["hooks", "guardrails", "claude-md", "git", "quality-gate"]
+}
