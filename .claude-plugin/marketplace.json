@@ -1,0 +1,1 @@
+{"name": "rules-that-hold", "description": "Checks that block commit, push and publish when a project rule is broken.", "owner": {"name": "Edge"}, "plugins": [{"name": "rules-that-hold", "source": "./", "description": "Block commit, push and publish when a project rule is broken."}]}
